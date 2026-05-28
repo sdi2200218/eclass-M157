@@ -1,0 +1,53 @@
+{
+  "users": [
+    {
+      "name": "admin",
+      "am": "admin",
+      "password": "admin",
+      "role": "admin",
+      "id": "1"
+    },
+    {
+      "name": "kostas",
+      "am": "sdi2200001",
+      "password": "1",
+      "role": "student",
+      "id": "2"
+    }
+
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "title": "Εισαγωγή στην e-τάξη",
+      "code": "M157",
+      "professor": "Επώνυμο Καθηγητή"
+    },
+    {
+      "id": "2",
+      "title": "Προχωρημένα Θέματα e-τάξης",
+      "code": "M158",
+      "professor": "Επώνυμο Καθηγητή 2"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "1",
+      "courseId": "1",
+      "title": "Καλωσήρθατε στο μάθημα",
+      "date": "2026-05-28"
+    },
+    {
+      "id": "2",
+      "courseId": "1",
+      "title": "Οδηγίες πλατφόρμας e-τάξης",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "3",
+      "courseId": "2",
+      "title": "Ανάρτηση πρώτου εγγράφου",
+      "date": "2026-06-01"
+    }
+  ]
+}
